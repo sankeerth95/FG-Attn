@@ -1,6 +1,6 @@
 # FG-Attn: Leveraging Fine-Grained Sparse Attention in Video Diffusion Models
 
-Code for the FG-Attn paper (TMLR): fine-grained sparse attention for video diffusion transformers,
+Code for FG-Attn: fine-grained sparse attention for video diffusion transformers,
 implemented as a sliced-attention kernel on FlashAttention 3.
 
 | path | contents |
