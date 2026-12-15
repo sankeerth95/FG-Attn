@@ -1,0 +1,3 @@
+[submodule "kernels"]
+	path = kernels
+	url = https://github.com/sankeerth95/FG-Attn-kernels.git
